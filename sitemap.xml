@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.example.com/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.example.com/product.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.example.com/modules.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.example.com/solutions.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.example.com/mobile-apps.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.example.com/security.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.example.com/pricing.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.example.com/resources.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.example.com/about.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.example.com/contact.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.example.com/demo.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.example.com/privacy.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://www.example.com/terms.html</loc><lastmod>2026-12-27</lastmod></url>
+</urlset>

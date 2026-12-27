@@ -1,0 +1,38 @@
+export const departments = [
+  [
+    "billing",
+    "Billing & collections",
+    "Where did today’s collections come from?",
+    "A patient pays part of an invoice today and returns later for the balance. Accounts can check payments against the original bill and review what is still due.",
+    "Compare collections with invoiced amounts and refunds.",
+    "Review revenue by service and department.",
+    "Check the payment method split at the end of a shift.",
+  ],
+  [
+    "laboratory",
+    "Laboratory",
+    "Which tests are taking the longest?",
+    "Start with requests waiting to be processed. When several tests are overdue, review turnaround times and the busiest hours before planning the next shift.",
+    "Maintain the test list and open individual lab orders.",
+    "Separate pending, in-progress and completed work.",
+    "Review frequently requested tests and sample types.",
+  ],
+  [
+    "pharmacy",
+    "Pharmacy & inventory",
+    "What changed in the medicine store?",
+    "A low-stock alert is a starting point. Select the store, review its recent purchases and sales, then check the movement history for the medicine in question.",
+    "Maintain supplier and medicine records.",
+    "Record stock receipts and sales at the counter.",
+    "Review low quantities and expiry alerts by store.",
+  ],
+  [
+    "branches",
+    "People & operations",
+    "How do you plan the next shift?",
+    "A team member takes leave while another covers a different location. Administrators can check the roster, review attendance and manage assignments for each branch.",
+    "Maintain staff profiles and department assignments.",
+    "Review shift rosters, leave and attendance.",
+    "Manage salary records, payroll runs and payments.",
+  ],
+];

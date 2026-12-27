@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | CareNexa HMS</title><meta name="description" content="Ask a product question or tell us about your facility."><meta property="og:title" content="Contact | CareNexa HMS"><meta property="og:description" content="Ask a product question or tell us about your facility.">
+<link rel="icon" href="assets/icon.png"><link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"><script defer src="site.js"></script></head>
+<body style="--blue:#115ef6"><a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a href="index.html" aria-label="CareNexa HMS home"
+      ><img class="logo" src="assets/logo.png" alt="CareNexa HMS"
+    /></a>
+    <nav id="navigation" aria-label="Main" class="">
+      <a href="product.html">Product</a><a href="features.html">Features</a
+      ><a href="solutions.html">Solutions</a><a href="pricing.html">Pricing</a
+      ><a href="about.html">About</a><a aria-current="page" href="contact.html">Contact</a>
+    </nav>
+    <a class="btn" href="demo.html">Book a Demo<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a
+    ><button
+      aria-label="Toggle navigation"
+      aria-controls="navigation"
+      aria-expanded="false"
+      class="menu"
+    >
+      <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main"><div class="intro tint center"><h1>Contact</h1><p>Ask a product question or tell us about your facility.</p></div><section class="wrap section split" id="contact">
+  <div>
+    <span class="kicker">Contact</span>
+    <h2>Talk to our team</h2>
+    <p>Tell us about your facility, ask a question or request a quote.</p>
+    <h3>Planning a new clinic?</h3>
+    <p>
+      Mention your opening date, departments and who will use the software. If
+      you already run a clinic, describe the part of your current process you
+      want to improve.
+    </p>
+    <h3>Comparing costs?</h3>
+    <p>
+      Use the <a href="pricing.html#quote">quote planner</a> to add locations,
+      team size and modules to your message.
+    </p>
+    <a class="link" href="demo.html">Book a demo →</a>
+  </div>
+  <form action="/api/enquiries" method="post">
+    <label
+      >Full name<input
+        required=""
+        pattern=".*\S.*"
+        autocomplete="name"
+        maxlength="100"
+        name="name" /></label
+    ><label
+      >Work email<input
+        required=""
+        type="email"
+        autocomplete="email"
+        maxlength="254"
+        name="email" /></label
+    ><label
+      >Hospital or clinic<input
+        autocomplete="organization"
+        maxlength="160"
+        required=""
+        pattern=".*\S.*"
+        name="organization" /></label
+    ><label
+      >Message
+      <textarea name="message" required="" maxlength="2000"></textarea></label
+    ><small>Do not include patient or medical information.</small
+    ><button class="btn">Send message<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></button
+    ><span role="status"></span>
+  </form>
+</section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a href="index.html" aria-label="CareNexa HMS home"
+        ><img class="logo" src="assets/logo.png" alt="CareNexa HMS"
+      /></a>
+      <p>
+        Hospital and clinic management for the front desk, consulting room and
+        back office.
+      </p>
+      <small>© 2026 CareNexa HMS</small>
+    </div>
+    <nav aria-label="Product links">
+      <strong>Product</strong><a href="product.html">Product tour</a
+      ><a href="features.html">All features</a
+      ><a href="product.html#apps">Mobile apps</a
+      ><a href="pricing.html">Pricing</a>
+    </nav>
+    <nav aria-label="Workflow links">
+      <strong>Solutions</strong><a href="solutions.html">By facility</a
+      ><a href="solutions.html#teams">By role</a
+      ><a href="solutions.html#branches">Multi-branch</a
+      ><a href="solutions.html#security">Access controls</a>
+    </nav>
+    <nav aria-label="Company links">
+      <strong>Get in touch</strong><a href="about.html">About us</a
+      ><a href="contact.html">Contact</a><a href="demo.html">Book a demo</a
+      ><a href="pricing.html#quote">Request a quote</a>
+    </nav>
+  </div>
+</footer>
+</body></html>

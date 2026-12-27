@@ -1,0 +1,54 @@
+<section class="wrap section split" id="demo">
+  <div>
+    <span class="kicker">Book a demo</span>
+    <h2>See {{name}} in action</h2>
+    <p>
+      Choose a preferred date for a walkthrough. Your booking will need separate
+      confirmation.
+    </p>
+    <h3>What would you like to see?</h3>
+    <p>
+      For a front desk walkthrough, ask to follow a booking through check-in and
+      consultation. For an accounts review, ask to trace an invoice from payment
+      to the daily collection summary.
+    </p>
+    <h3>Who should join?</h3>
+    <p>
+      Invite the people who use the workflow and the person who manages
+      permissions. Include your preferred time and time zone in the message.
+    </p>
+    <a class="link" href="contact.html">Contact us →</a>
+  </div>
+  <form action="/api/enquiries" method="post">
+    <label
+      >Full name<input
+        required=""
+        pattern=".*\S.*"
+        autocomplete="name"
+        maxlength="100"
+        name="name" /></label
+    ><label
+      >Work email<input
+        required=""
+        type="email"
+        autocomplete="email"
+        maxlength="254"
+        name="email" /></label
+    ><label
+      >Hospital or clinic<input
+        autocomplete="organization"
+        maxlength="160"
+        required=""
+        pattern=".*\S.*"
+        name="organization" /></label
+    ><label>Preferred date<input type="date" required="" name="date" /></label
+    ><label
+      >Message (optional)<textarea
+        name="message"
+        maxlength="2000"
+      ></textarea></label
+    ><small>Do not include patient or medical information.</small
+    ><button class="btn">Request demo{{icon:arrow-right}}</button
+    ><span role="status"></span>
+  </form>
+</section>

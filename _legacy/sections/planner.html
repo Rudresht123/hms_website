@@ -1,0 +1,73 @@
+<section class="wrap section split planner" id="quote">
+  <div>
+    <span class="kicker">Request a quote</span>
+    <h2>What should your quote cover?</h2>
+    <p>
+      Choose the teams that need access and tell us how many locations you run.
+      Review the summary on the contact page before sending your request.
+    </p>
+    <h3>What to include</h3>
+    <p>
+      Mention any shared pharmacy stores, separate lab counters or staff who
+      rotate between branches. These details help explain how the system would
+      be used.
+    </p>
+  </div>
+  <form action="contact.html" method="get" id="plan">
+    <label
+      >Number of locations<input
+        type="number"
+        min="1"
+        max="9999"
+        required
+        name="locations"
+        value="1"
+    /></label>
+    <label
+      >People who need access<input
+        type="number"
+        required
+        min="1"
+        max="99999"
+        name="staff"
+        placeholder="Include doctors and staff"
+    /></label>
+    <fieldset>
+      <legend>Departments and tools</legend>
+      <label
+        ><input
+          type="checkbox"
+          name="module"
+          value="Appointments and OPD"
+          checked
+        />Appointments and OPD</label
+      >
+      <label
+        ><input
+          type="checkbox"
+          name="module"
+          value="Patient records"
+          checked
+        />Patient records</label
+      >
+      <label
+        ><input type="checkbox" name="module" value="Billing" />Billing</label
+      >
+      <label
+        ><input
+          type="checkbox"
+          name="module"
+          value="Laboratory"
+        />Laboratory</label
+      >
+      <label
+        ><input type="checkbox" name="module" value="Pharmacy" />Pharmacy</label
+      >
+      <label
+        ><input type="checkbox" name="module" value="HR and payroll" />HR and
+        payroll</label
+      >
+    </fieldset>
+    <button class="btn">Review my request {{icon:arrow-right}}</button>
+  </form>
+</section>

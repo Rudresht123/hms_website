@@ -1,0 +1,53 @@
+<div class="art" role="group" aria-label="Product screenshots">
+  <div class="rings"></div>
+  <svg class="pulse" viewBox="0 0 800 120" aria-hidden="true">
+    <path
+      d="M0 65H170L189 65L202 44L216 95L232 8L249 112L265 45L280 65H520L536 65L548 50L560 88L578 22L594 98L610 65H800"
+    />
+  </svg>
+  <div class="devices">
+    <button
+      class="laptop"
+      aria-label="Enlarge web dashboard screenshot"
+      aria-haspopup="dialog"
+    >
+      <img
+        width="1800"
+        height="1200"
+        src="assets/dashboard.png"
+        alt="Clinic dashboard with revenue by department and top services"
+        fetchpriority="high"
+      />
+      <span class="expand" aria-hidden="true"
+        ><svg viewBox="0 0 24 24">
+          <path d="M4 10V4H10M14 4H20V10M20 14V20H14M10 20H4V14" /></svg
+      ></span>
+    </button>
+    <div class="phone companion">
+      <img
+        width="1080"
+        height="1920"
+        src="assets/01_home.png"
+        alt="Staff app daily schedule"
+      />
+    </div>
+  </div>
+  <div class="switcher">
+    <button aria-pressed="true" data-view="dashboard">
+      {{icon:monitor}} Dashboard
+    </button>
+    <button aria-pressed="false" data-view="branches">
+      {{icon:network}} Branches
+    </button>
+    {{extraViews}}
+  </div>
+  <small>Web &amp; mobile preview · Sample data</small>
+  <dialog aria-label="Web application preview">
+    <div class="tools">
+      <strong>Web dashboard · Sample data</strong
+      ><button class="zoom">Zoom in</button
+      ><button class="close" aria-label="Close preview">×</button>
+    </div>
+    <div class="enlarged" tabindex="0"><img alt="" /></div>
+  </dialog>
+</div>
