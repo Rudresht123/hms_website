@@ -1,5 +1,8 @@
+# Written by _tools/seo.mjs from site.url in assets/js/config.js.
+# Search engines read robots.txt only at the root of a domain (https://rudresht123.github.io/robots.txt).
+# While this site lives under /hms_website/, this copy is not read: submit the sitemap
+# in Google Search Console instead. With a custom domain it takes effect as it is.
 User-agent: *
 Allow: /
-Disallow: /_legacy/
 
-Sitemap: https://www.example.com/sitemap.xml
+Sitemap: https://rudresht123.github.io/hms_website/sitemap.xml

@@ -23,6 +23,25 @@ window.SITE_CONFIG = {
       "Hospital management software that connects OPD, records, pharmacy, billing, laboratory, HR and every branch.",
   },
 
+  /* Website address and search engine settings. _tools/seo.mjs uses these for
+     canonical links, sitemap.xml, robots.txt, social previews and structured data.
+     After changing anything here, run:  node _tools/seo.mjs */
+  site: {
+    // Full public address of the website, ending with "/".
+    // GitHub Pages project site: "https://<user>.github.io/<repository>/"
+    // Custom domain:             "https://www.yourdomain.com/"
+    url: "https://rudresht123.github.io/hms_website/",
+    // Google Search Console, "HTML tag" method: paste only the content="…" value.
+    googleSiteVerification: null,
+    // Bing Webmaster Tools, "HTML Meta Tag" method: paste only the content="…" value.
+    bingSiteVerification: null,
+    locale: "en_IN",
+    themeColor: "#ffffff",
+    // Image shown when a page is shared on social media or in chat apps (1200 × 630).
+    socialImage: "assets/img/og-image.jpg",
+    socialImageAlt: "CareNexa HMS hospital dashboard, shown with sample data",
+  },
+
   /* Slim bar above the header. Set to null to hide it. Visitors can dismiss it. */
   announcement: {
     badge: "Live demo",
